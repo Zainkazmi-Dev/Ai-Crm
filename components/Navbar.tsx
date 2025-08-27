@@ -1,0 +1,21 @@
+"use client";
+import AddTeamDialog from "./AddTeamDialog";
+import SignOutBtn from "./SignOutBtn";
+
+export default function Navbar({
+  id,
+  organizationId,
+}: {
+  id: string;
+  organizationId: string;
+}) {
+  return (
+    <nav className="flex justify-between items-center px-4 py-2 bg-white/50 border-b border-gray-200">
+      <h1 className="text-xl font-bold">Teams</h1>
+      <div className="flex items-center gap-4">
+        <AddTeamDialog userId={id} organization_id={organizationId} />
+        <SignOutBtn />
+      </div>
+    </nav>
+  );
+}
